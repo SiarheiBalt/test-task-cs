@@ -1,8 +1,7 @@
 import {type FC, type ComponentType} from 'react'
 import {useLocation, useNavigate} from 'react-router'
 import {Sidebar} from '../sidebar'
-import {styles} from '../../examples/RouterSidebar/styles'
-
+import {styles} from '../RouterMenu/styles'
 type RouterMenuItemProps = {
     label: string
     to: string

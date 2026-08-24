@@ -1,7 +1,6 @@
 import {useId, type FC, type ReactNode} from 'react'
 import {Sidebar} from '../sidebar'
-import {styles} from '../../examples/RouterSidebar/styles'
-
+import {styles} from '../RouterMenu/styles'
 type RouterMenuGroupType = {
     children: ReactNode
 }

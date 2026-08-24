@@ -1,5 +1,5 @@
 import {Sidebar} from '../sidebar'
-import {styles} from '../../examples/RouterSidebar/styles'
+import {styles} from '../RouterMenu/styles'
 import {PanelLeftClose, PanelLeftOpen} from 'lucide-react'
 
 const RouterMenuToggle = () => {

@@ -1,6 +1,6 @@
 import {type FC, type ComponentType} from 'react'
 import {Sidebar} from '../sidebar'
-import {styles} from '../../examples/RouterSidebar/styles'
+import {styles} from '../RouterMenu/styles'
 
 type RouterMenuTriggerProps = {
     label: string
