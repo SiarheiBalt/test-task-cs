@@ -1,4 +1,4 @@
-import type { SidebarClassNameProps } from '../../components/sidebar/types'
+import type { SidebarClassNameProps } from '../sidebar/types'
 
 export const styles = {
     sidebar: ({collapsed, isMobile}: SidebarClassNameProps) => `
