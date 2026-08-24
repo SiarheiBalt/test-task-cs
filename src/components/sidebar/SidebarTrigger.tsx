@@ -7,11 +7,10 @@ type Props = {
     children: ReactNode
     className: string | ((state: SidebarClassNameProps) => string)
     icon?: ReactNode
-    isActive: boolean
 }
 
-const SidebarTrigger: FC<Props> = ({children, className, icon, isActive}) => {
-    const { groupId } = useSidebarGroup()
+const SidebarTrigger: FC<Props> = ({children, className, icon}) => {
+    const { groupId, isActiveGroup } = useSidebarGroup()
     const { openedGroup, setOpenedGroup, collapsed, isMobile } = useSidebarState()
 
     const isOpen = openedGroup === groupId
@@ -33,12 +32,12 @@ const SidebarTrigger: FC<Props> = ({children, className, icon, isActive}) => {
     }
 
     useEffect(() => {
-        if(isActive) setOpenedGroup(groupId)
+        if(isActiveGroup) setOpenedGroup(groupId)
     }, [])
 
     const resolvedClassName =
         typeof className === 'function'
-            ? className({ isOpen, collapsed, isActive, isMobile })
+            ? className({ isOpen, collapsed, isActive: isActiveGroup, isMobile })
             : className;
 
     return (
